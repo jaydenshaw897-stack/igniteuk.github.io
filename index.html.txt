@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IgniteUK Roleplay</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background: #000;
+      color: #fff;
+    }
+
+    header {
+      height: 100vh;
+      background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/hero.png') center/cover no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 4rem;
+      font-weight: 800;
+    }
+
+    header p {
+      margin-top: 15px;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    .buttons {
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 15px 30px;
+      margin: 10px;
+      border: 2px solid #fff;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 600;
+      transition: 0.3s;
+    }
+
+    .btn:hover {
+      background: #fff;
+      color: #000;
+    }
+
+    section {
+      padding: 80px 10%;
+    }
+
+    .section-title {
+      font-size: 2.5rem;
+      margin-bottom: 20px;
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 30px;
+    }
+
+    .card {
+      background: #111;
+      padding: 30px;
+      border: 1px solid #222;
+    }
+
+    footer {
+      background: #050505;
+      padding: 30px;
+      text-align: center;
+      border-top: 1px solid #222;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HERO -->
+  <header>
+    <div>
+      <h1>IgniteUK</h1>
+      <p>#RESPECTISKEY</p>
+      <div class="buttons">
+        <a href="https://discord.gg/igniteuk" class="btn">Join Discord</a>
+        <a href="fivem://connect/connect.igniteuk.com" class="btn">Connect</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ABOUT -->
+  <section>
+    <h2 class="section-title">About Us</h2>
+    <p>
+      IgniteUK is a serious roleplay FiveM server focused on realism, fair roleplay,
+      and community-first development. Built for players who value respect and quality RP.
+    </p>
+  </section>
+
+  <!-- FEATURES -->
+  <section>
+    <h2 class="section-title">Why IgniteUK?</h2>
+    <div class="features">
+      <div class="card">🚓 Realistic UK Police & Emergency Services</div>
+      <div class="card">🏙️ Custom MLOs & Maps</div>
+      <div class="card">💼 Real Economy & Jobs</div>
+      <div class="card">🛠️ Active Development & Staff</div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2025 IgniteUK Roleplay. All Rights Reserved.</p>
+  </footer>
+
+</body>
+</html>
